@@ -4,13 +4,13 @@ A secure personal password manager built with Java, JDBC, and MySQL. This applic
 
 ## Features
 
-- ✅ Add new password entries
-- ✅ View all stored passwords
-- ✅ Search passwords by website
-- ✅ Update existing passwords
-- ✅ Delete passwords
-- ✅ AES encryption for password storage
-- ✅ Secure database storage using MySQL
+- Add new password entries
+- View all stored passwords
+- Search passwords by website
+- Update existing passwords
+- Delete passwords
+- AES encryption for password storage
+- Secure database storage using MySQL
 
 ## Prerequisites
 
@@ -52,13 +52,12 @@ private static final String DB_PASSWORD = "root";  // Change to your MySQL passw
 
 ### 3. Configure Encryption Key (Important!)
 
-**⚠️ SECURITY WARNING**: The default encryption key in `PasswordEncryption.java` is for demonstration only. 
+**SECURITY WARNING**: The default encryption key in `PasswordEncryption.java` is for demonstration only. 
 
 For production use, you should:
 - Change the `MASTER_KEY` constant in `PasswordEncryption.java`
 - Use a strong, randomly generated key
 - Consider storing the key in an environment variable or secure key file
-- Never commit your encryption key to version control
 
 ### 4. Build the Project
 
